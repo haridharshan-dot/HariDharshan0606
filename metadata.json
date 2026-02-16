@@ -1,0 +1,8 @@
+{
+  "name": "BioVerity KYC",
+  "description": "Advanced KYC application using Photoplethysmography (PPG) and AI liveness detection to distinguish real human presence from deepfakes and static images.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
